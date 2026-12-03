@@ -154,6 +154,7 @@ Last curated: 2026-06-13.
 
 - **Awesome World Models** — A broad world-model collection; use this repo as the narrower latent-reasoning and latent-control companion. [![List](https://img.shields.io/badge/List-GitHub-blueviolet.svg)](https://github.com/knightnemo/Awesome-World-Models)
 - **Awesome Robotics Foundation Models** — A robotics foundation-model reading list useful for embodied and VLA context. [![List](https://img.shields.io/badge/List-GitHub-blueviolet.svg)](https://github.com/robotics-survey/Awesome-Robotics-Foundation-Models)
+- **Awesome Embodied AI** — A bilingual companion reference with an embodied world-model index and links to robot-learning models and simulators. [![List](https://img.shields.io/badge/List-GitHub-blueviolet.svg)](https://github.com/fendouai/awesome-embodied-ai)
 
 ## Contributing
 
